@@ -1,1 +1,1 @@
-<h2>merge-intervals Notes</h2><hr>[ Time taken: 10m 25s ]
+<h2>merge-intervals Notes</h2><hr>[ Time taken: 9m 3s ]
