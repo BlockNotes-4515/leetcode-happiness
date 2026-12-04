@@ -1,14 +1,16 @@
 class Solution {
     public void reverseString(char[] s) {
 
-        int i=0;
-        int j=s.length-1;
-        while(i<=j){
-            char temp=s[i];
-            s[i]=s[j];
-            s[j]=temp;
-            i++;
-            j--;
+        String rev="";
+        int l=s.length-1;
+
+        //Entering the reverse items in 'rev'
+        for(int i=l;i>=0;i--){
+            rev+=s[i];
+        }
+        //simple pring the reverse character of the string characters here
+        for(int i=0;i<s.length;i++){
+            s[i]=rev.charAt(i);
         }
     }
 }
