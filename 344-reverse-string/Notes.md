@@ -1,1 +1,1 @@
-<h2>reverse-string Notes</h2><hr>[ Time taken: 1m 3s ]
+<h2>reverse-string Notes</h2><hr>[ Time taken: 8m 23s ]
