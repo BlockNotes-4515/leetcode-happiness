@@ -1,47 +1,27 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
-        
-        //We use with stack approach  with twice because it's a circular array
+
+        //Total Length of the nums
         int n=nums.length;
-        int[] res=new int[n];
-        Stack<Integer> stack=new Stack<>();
-        for(int i=0;i<n;i++){
-            res[i]=-1;
-        }
-        for(int i=0;i<n;i++){
-            while(true){
-                if(stack.isEmpty()){
-                    stack.push(i);
-                    break;
-                }
-                int indx=stack.peek();
-                if(nums[i]>nums[indx]){
-                    res[indx]=nums[i];
-                    stack.pop();
-                }
-                else{
-                    stack.push(i);
-                    break;
+        int ans[]=new int[n];
+
+        //Creating the main stack here
+        Stack<Integer> st=new Stack<>();
+
+        for(int i=2*n-1;i>=0;i--){
+            int idx=(i%n);
+            while(!st.isEmpty() && st.peek()<=nums[idx]){
+                st.pop();
+            }
+            if(i<n){
+                if(st.isEmpty()){
+                    ans[idx]=-1;
+                }else{
+                    ans[idx]=st.peek();
                 }
             }
+            st.push(nums[idx]);
         }
-        for(int i=0;i<n;i++){
-            while(true){
-                if(stack.isEmpty()){
-                    stack.push(i);
-                    break;
-                }
-                int indx=stack.peek();
-                if(nums[i]>nums[indx]){
-                    res[indx]=nums[i];
-                    stack.pop();
-                }
-                else{
-                    stack.push(i);
-                    break;
-                }
-            }
-        }
-        return res;
+        return ans;
     }
 }
