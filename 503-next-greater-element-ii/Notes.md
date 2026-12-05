@@ -1,1 +1,1 @@
-<h2>next-greater-element-ii Notes</h2><hr>[ Time taken: 36m 38s ]
+<h2>next-greater-element-ii Notes</h2><hr>[ Time taken: 34m 30s ]
