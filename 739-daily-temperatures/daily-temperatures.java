@@ -1,28 +1,32 @@
 class Solution {
     public int[] dailyTemperatures(int[] temperatures) {
 
-        //Bruete Force Approach
         /*
+        //Using the Bruete force approach
         int n=temperatures.length;
         int ans[]=new int[n];
+
+        //Time Limit Exceeded beacuse taking too much time O(n^2)
         for(int i=0;i<n;i++){
             for(int j=i+1;j<n;j++){
                 if(temperatures[i]<temperatures[j]){
-                    ans[i]=j-i;
+                    ans[i]=(j-i);
                     break;
                 }
             }
         }
-        return ans; 
+        return ans;
         */
-        //We, use the optimized approach using the stack data strutures
+
+        
+        //Total length of the array
         int n=temperatures.length;
         int ans[]=new int[n];
 
-        //Creating the stack here
+        //Creating the main stack here
         Stack<Integer> stack=new Stack<>();
 
-        //Forwarding the loops in forward-moving
+        //Now forward propogate the array and then store in new array of 'ans'
         for(int i=0;i<n;i++){
             while(!stack.isEmpty() && temperatures[i]>temperatures[stack.peek()]){
                 int index=stack.pop();
@@ -30,6 +34,6 @@ class Solution {
             }
             stack.push(i);
         }
-        return ans;  
+        return ans;
     }
 }
