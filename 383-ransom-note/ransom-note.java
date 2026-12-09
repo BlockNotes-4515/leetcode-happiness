@@ -14,7 +14,6 @@ class Solution {
             map2.put(ch,map2.getOrDefault(ch,0)+1);
         }
         //Check wether the magazine have enough character in the ransomNote part of the creation
-        //int n=ransomNote.length();
         for(char ch:ransomNote.toCharArray()){
             if(map.getOrDefault(ch,0)<map2.get(ch)){
                 return false;
