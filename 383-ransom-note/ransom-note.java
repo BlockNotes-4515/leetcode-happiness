@@ -15,22 +15,12 @@ class Solution {
         }
 
         //Finding the ransomNote made uniquely from the main magazine there
-        /*
-        for(int i=0;i<n;i++){
-            if(map.get(ransomNote.charAt(i))==map2.get(magazine.charAt(i))){
-                return true;
-            }
-        }
-        return false;
-        */
-        // Check whether magazine has enough characters
-        for(char ch : ransomNote.toCharArray()) {
-
-            if(map.getOrDefault(ch, 0) < map2.get(ch)) {
+        //Check magazine have sufficient character used in ransomNote or not?
+        for(char ch:ransomNote.toCharArray()){
+            if(map.getOrDefault(ch,0)<map2.get(ch)){
                 return false;
             }
         }
-
         return true;
     }
 }
