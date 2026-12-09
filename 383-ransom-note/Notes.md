@@ -1,1 +1,1 @@
-<h2>ransom-note Notes</h2><hr>[ Time taken: 15m 54s ]
+<h2>ransom-note Notes</h2><hr>[ Time taken: 11m 59s ]
