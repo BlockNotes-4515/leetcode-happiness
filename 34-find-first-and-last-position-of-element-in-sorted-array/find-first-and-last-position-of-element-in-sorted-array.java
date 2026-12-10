@@ -4,11 +4,12 @@ class Solution {
         int first=-1;
         int last=-1;
 
-        //Finding the first occurence
+        //Finding theindex of the first number occurrences
+        int n=nums.length;
         int left=0;
-        int right=nums.length-1;
+        int right=n-1;
         while(left<=right){
-            int mid=(left+right)/2;
+            int mid=left+(right-left)/2;
 
             if(nums[mid]==target){
                 first=mid;
@@ -16,15 +17,14 @@ class Solution {
             }
             else if(nums[mid]<target){
                 left=mid+1;
-            }
-            else{
+            }else{
                 right=mid-1;
             }
         }
 
-        //Finding the last occurrence
+        //Finding the index of the last number occurrences in an array
         left=0;
-        right=nums.length-1;
+        right=n-1;
         while(left<=right){
             int mid=left+(right-left)/2;
 
@@ -34,8 +34,7 @@ class Solution {
             }
             else if(nums[mid]<target){
                 left=mid+1;
-            }
-            else{
+            }else{
                 right=mid-1;
             }
         }
