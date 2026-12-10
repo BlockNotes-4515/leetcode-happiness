@@ -1,1 +1,1 @@
-<h2>binary-search Notes</h2><hr>[ Time taken: 36m 5s ]
+<h2>binary-search Notes</h2><hr>[ Time taken: 3m 12s ]
