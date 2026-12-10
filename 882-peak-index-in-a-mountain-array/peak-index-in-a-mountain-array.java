@@ -1,8 +1,9 @@
 class Solution {
     public int peakIndexInMountainArray(int[] arr) {
-        
+
+        int n=arr.length;
         int left=0;
-        int right=arr.length-1;
+        int right=n-1;
         while(left<right){
             int mid=left+(right-left)/2;
 
@@ -13,6 +14,6 @@ class Solution {
                 left=mid+1;
             }
         }
-        return right;
+        return left;
     }
 }
