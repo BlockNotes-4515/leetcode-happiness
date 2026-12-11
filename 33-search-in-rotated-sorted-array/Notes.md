@@ -1,1 +1,1 @@
-<h2>search-in-rotated-sorted-array Notes</h2><hr>[ Time taken: 26m 45s ]
+<h2>search-in-rotated-sorted-array Notes</h2><hr>[ Time taken: 17m 38s ]
