@@ -1,1 +1,1 @@
-<h2>find-minimum-in-rotated-sorted-array Notes</h2><hr>[ Time taken: 5m 35s ]
+<h2>find-minimum-in-rotated-sorted-array Notes</h2><hr>[ Time taken: 22m 46s ]
