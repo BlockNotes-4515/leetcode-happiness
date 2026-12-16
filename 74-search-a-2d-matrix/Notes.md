@@ -1,1 +1,1 @@
-<h2>search-a-2d-matrix Notes</h2><hr>[ Time taken: 16m 59s ]
+<h2>search-a-2d-matrix Notes</h2><hr>[ Time taken: 9m 1s ]
