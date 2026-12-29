@@ -20,12 +20,13 @@ class Solution {
         preorder(root,result);
         return result;
     }
-    private void preorder(TreeNode root, List<Integer> result){
+    private void preorder(TreeNode root,List<Integer> result){
 
         if(root==null){
             return;
         }
-        result.add(root.val); // Root->Left->Right
+        //Using the preorder traversal (root->left->right)
+        result.add(root.val);
         preorder(root.left,result);
         preorder(root.right,result);
     }
