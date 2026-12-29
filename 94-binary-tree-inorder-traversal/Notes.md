@@ -1,1 +1,1 @@
-<h2>binary-tree-inorder-traversal Notes</h2><hr>[ Time taken: 4m 8s ]
+<h2>binary-tree-inorder-traversal Notes</h2><hr>[ Time taken: 8m 20s ]
