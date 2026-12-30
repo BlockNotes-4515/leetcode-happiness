@@ -1,1 +1,1 @@
-<h2>invert-binary-tree Notes</h2><hr>[ Time taken: 2m 45s ]
+<h2>invert-binary-tree Notes</h2><hr>[ Time taken: 2m 4s ]
