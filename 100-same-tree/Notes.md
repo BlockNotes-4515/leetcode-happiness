@@ -1,1 +1,1 @@
-<h2>same-tree Notes</h2><hr>[ Time taken: 4m 11s ]
+<h2>same-tree Notes</h2><hr>[ Time taken: 3m 32s ]
