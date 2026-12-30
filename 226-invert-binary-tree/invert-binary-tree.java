@@ -15,19 +15,20 @@
  */
 class Solution {
     public TreeNode invertTree(TreeNode root) {
-        
+
+        //Inver the tree by swapping the left with right nodes here
         if(root==null){
             return null;
         }
-        //Using the brute approach method values
+        //Swapping the leftNode with the rightNode
         TreeNode temp=root.left;
         root.left=root.right;
         root.right=temp;
 
-        //Swapping the values of the subtrees
         invertTree(root.left);
         invertTree(root.right);
 
+        //Returning the main root here
         return root;
     }
 }
