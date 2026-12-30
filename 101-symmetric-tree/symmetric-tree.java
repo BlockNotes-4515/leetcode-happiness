@@ -15,22 +15,22 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        
-        //checking the mirror of the binary subtree
-        return mirror(root.left, root.right);
-    }
-    private boolean mirror(TreeNode left, TreeNode right){
 
+        return mirror(root.left,root.right);
+    }
+    public boolean mirror(TreeNode left, TreeNode right){
+
+        //Condition: 1- if both are null
         if(left==null && right==null){
             return true;
         }
-        if(left==null || right==null){
+        else if(left==null || right==null){
             return false;
         }
-        if(left.val!=right.val){
+        else if(left.val!=right.val){
             return false;
         }
-        return mirror(left.left,right.right)&&
-        mirror(left.right,right.left);
+        return mirror(left.right,right.left) &&
+        mirror(left.left,right.right);
     }
 }
