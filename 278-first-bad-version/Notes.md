@@ -1,1 +1,1 @@
-<h2>first-bad-version Notes</h2><hr>[ Time taken: 3m 7s ]
+<h2>first-bad-version Notes</h2><hr>[ Time taken: 9m 39s ]
