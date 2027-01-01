@@ -4,6 +4,7 @@
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
 
+        //We using the "Binary Search" where we easily find the first bad search number given here
         int left=1;
         int right=n;
         while(left<right){
