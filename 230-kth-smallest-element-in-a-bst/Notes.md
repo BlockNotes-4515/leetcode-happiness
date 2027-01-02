@@ -1,1 +1,1 @@
-<h2>kth-smallest-element-in-a-bst Notes</h2><hr>[ Time taken: 2m 59s ]
+<h2>kth-smallest-element-in-a-bst Notes</h2><hr>[ Time taken: 3m 15s ]
